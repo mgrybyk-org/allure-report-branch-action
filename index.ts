@@ -128,5 +128,5 @@ try {
     core.setOutput('run_unique_id', runUniqueId)
     core.setOutput('report_path', reportDir)
 } catch (error) {
-    core.setFailed(error.message)
+    core.setFailed(error instanceof Error ? error.message : String(error))
 }

@@ -2,7 +2,9 @@
 
 A **Docker** version of the Allure Report with history per branch (type: `docker`)
 
-JavaScript version of the action: [allure-report-with-history-per-branch-js](https://github.com/marketplace/actions/allure-report-with-history-per-branch-js). The JavaScript variant is recommended!
+> [!WARNING]
+> This action is deprecated. If you use it in an existing workflow, plan to migrate to:
+> [allure-report-with-history-per-branch-js](https://github.com/marketplace/actions/allure-report-with-history-per-branch-js). 
 
 See examples:
 
